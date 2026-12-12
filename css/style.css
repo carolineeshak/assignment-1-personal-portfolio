@@ -1,0 +1,230 @@
+
+* {
+  box-sizing: border-box;
+  
+}
+
+#cv {
+  background-color: #ECF0F3;
+
+  /* start header section */
+}
+
+.section {
+  background-color: rgb(22, 71, 118);
+  width: 75%;
+  margin: 20px auto;
+  border-radius: 20px;
+  text-align: center;
+  padding: 20px;
+  font-size: 25px;
+
+}
+
+#header .section h2 {
+  color: #F2FFFE;
+}
+
+#header .section p {
+
+  color: #7BACDE;
+}
+
+#header .section a {
+  background-color: #295782;
+  color: #A5BBDB;
+  border-radius: 40px;
+  padding: 10px;
+  border: 0.2px #366597 solid;
+  margin: 3px;
+  text-decoration: none;
+  
+}
+
+/* end section header */
+
+
+
+
+/* srart section about-me */
+.clear-fix {
+  clear: both;
+}
+
+#about-me .section {
+  background-color: #FFFFFF;
+  text-align: left;
+
+}
+
+#about-me h2 {
+  text-align: left;
+  color: #1B4390;
+  border-bottom: 2px #F0F5F3 solid;
+  padding: 0 0 15px 0;
+
+
+}
+
+#about-me img {
+  border-radius: 100%;
+  width: 20%;
+  float: left;
+  padding: 0 25px;
+}
+
+.right-side {
+  float: left;
+}
+
+#about-me b {
+  color: #216EA3;
+
+}
+
+#about-me button {
+  background-color: #0E64AC;
+  color: white;
+  padding: 10px;
+  border-radius: 10px;
+  font-size: 25px;
+
+}
+
+/* end section about-me*/
+
+
+/* start section skills */
+.clear-fix {
+  clear: both;
+}
+
+#skills .section {
+  background-color: #FCFFFF;
+}
+
+#skills h2 {
+  text-align: left;
+  color: #1B4390;
+  border-bottom: 2px #F0F5F3 solid;
+  padding: 0 0 15px 0;
+}
+
+#skills p {
+  text-align: left;
+}
+
+.list h4 {
+  color: #326993;
+  text-align: left;
+  
+}
+.part {
+  background-color: #FFFFFF;
+  width: 25%;
+  float: left;
+  padding: 0 20px;
+  
+}
+.sec{
+  background-color:#FAFBFF;
+  border-radius: 20px;
+  padding: 5px 20px;
+  border-left: 2px solid #F1F1F1;
+}
+/* end section skills */
+
+
+/* start section experience */
+.clear-fix{
+  clear: both;
+}
+#experience .section {
+  background-color: #FCFFFF;
+}
+#experience h2 {
+  text-align: left;
+  color: #1B4390;
+  border-bottom: 2px #F0F5F3 solid;
+  padding: 0 0 5px 0;
+}
+#senior{
+  text-align: left;
+  background-color: #F9FBFC;
+  border-left: 6px solid #2778AC;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 40px;
+
+  
+}
+
+.pic img{
+   border-radius:20px;
+  width: 12%;
+  padding: 15px 20px;
+  border: 1px solid #E4E6EA;
+  float: left;
+  margin: 0 20px;
+  background-color: white;
+
+}
+
+#senior .content{
+  float: left;
+  margin: 5px;
+}
+.content h4{
+  color: rgb(51, 103, 149);
+}
+.p-content{
+  margin:0 0 20px 0;
+}
+/* end section skills */
+
+
+/* start section contact */
+
+#contact h2{
+  text-align: left;
+  color: white;
+  border-bottom: 4px #235385 solid;
+  padding: 0 0 5px 0;
+}
+.content-contact{
+  text-align: left;
+}
+.content-contact p{
+  color: #cadaeb;
+}
+.content-contact button{
+  color: white;
+  background-color: #2F5E8B;
+  padding: 20px;
+  border-radius: 10px ;
+  border: 1px solid #2B5888;
+  margin: 2px;
+}
+/* end section contact */
+
+
+/* start section right */
+
+
+#right .section{
+  background-color: #071A36;
+}
+#right p{
+  color: white;
+}
+#right span{
+  color: #5C8AA3;
+}
+
+
+
+
+
+
+
+
